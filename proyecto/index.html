@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraTech Solutions - Innovación del Futuro</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="header-principal">
+        <div class="header-container">
+            <div class="logo-area">
+                <img src="Img/logo.png" alt="" class="logo-img">
+                <span class="site-name"></span>
+            </div>
+            <nav class="nav-principal">
+                <ul>
+                    <li><a href="#quienes-somos">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#tabla-planes">Planes</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                    <li><a href="#contacto-form">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="banner-principal">
+        <div class="banner-content">
+            <h2>Innovación del Futuro Hoy</h2>
+            <p>Impulsamos la transformación digital con soluciones de software e Inteligencia Artificial.</p>
+        </div>
+    </section>
+
+    <main>
+        <section id="quienes-somos" class="seccion-info">
+            <h2>Quiénes Somos</h2>
+            <p>Fundada en el año 2001, AuraTech Solutions nació con el sueño de democratizar el acceso a la tecnología.</p>
+        </section>
+
+        <section id="servicios" class="seccion-info">
+            <h2>Nuestros Servicios</h2>
+            <p>Ofrecemos herramientas digitales diseñadas para llevar a tu organización al siguiente nivel operativo:</p>
+            <ul class="lista-desordenada">
+                <li>Desarrollo de Software a Medida (Web y Móvil)</li>
+                <li>Consultoría en Cloud Computing (SaaS)</li>
+                <li>Ciberseguridad Avanzada y Encriptación de Datos</li>
+                <li>Modelos Predictivos y Chatbots con Inteligencia Artificial</li>
+            </ul>
+        </section>
+
+        <section id="por-que" class="seccion-info">
+            <h2>¿Por qué elegirnos?</h2>:
+            <p>Contamos con una metodología de trabajo ágil y estructurada que garantiza el éxito de cada proyecto</p>
+            <ol class="lista-ordenada">
+                <li>Reunión inicial y levantamiento de requerimientos.</li>
+                <li>Planificación de arquitectura y diseño de interfaz UX/UI.</li>
+                <li>Desarrollo iterativo con control de calidad continuo.</li>
+                <li>Despliegue seguro en entornos de producción y soporte.</li>
+            </ol>
+        </section>
+
+        <hr>
+
+        <section id="tabla-planes" class="seccion-tabla">
+            <h2>Planes de Infraestructura Cloud</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Plan</th>
+                        <th>Capacidad</th>
+                        <th>Soporte</th>
+                        <th>Ancho de Banda</th>
+                        <th>Precio Mensual</th>
+                    </tr>
+                </thead>
+            </table>
+        </section>
+
+        <hr>
+
+        <section id="galeria" class="seccion-galeria">
+            <h2>Nuestras Instalaciones y Equipo</h2>
+            <div class="grid-galeria">
+                <img src="Img/oficina.png" alt="Oficinas de AuraTech">
+                <img src="Img/desarrollo.png" alt="Equipo de Desarrollo trabajando">
+                <img src="Img/servidores.png" alt="Servidores Cloud">
+                <img src="Img/diseñoUI.png" alt="Reunión de Diseño UI">
+                <img src="Img/soporte.png" alt="Área de Soporte Técnico">
+                <img src="Img/ia.png" alt="Laboratorio de Inteligencia Artificial">
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="contacto-form" class="seccion-formulario">
+            <h2>Solicita una Consultoría Gratuita</h2>
+            <form action="#" method="POST">
+                
+                <div class="form-group">
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="20">
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="apellido">Apellido:</label>
+                    <input type="text" id="apellido" name="apellido" required minlength="3" maxlength="20">
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="correo">Correo Electrónico:</label>
+                    <input type="email" id="correo" name="correo" required>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" required>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="fecha">Fecha Sugerida para Reunión:</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+                <br>
+                <div class="form-group">
+                    <label for="servicio-interes">Servicio de Interés:</label>
+                    <select id="servicio-interes" name="servicio-interes" required>
+                        <option value="">Selecciona una opción</option>
+                        <option value="software">Desarrollo de Software</option>
+                        <option value="cloud">Cloud Computing</option>
+                        <option value="ciberseguridad">Ciberseguridad</option>
+                        <option value="ia">Inteligencia Artificial</option>
+                    </select>
+                </div>
+
+                <div class="form-group-radio-check">
+                    <p>¿Es tu empresa una startup?  :</p>
+                    <label><input type="radio" name="startup" value="si" required> Sí</label>
+                    <label><input type="radio" name="startup" value="no"> No</label>
+                </div>
+
+                <div class="form-group-radio-check">
+                    <p>Términos y Preferencias:</p>
+                    <label><input type="checkbox" name="terminos" required> Acepto los términos de privacidad</label>
+                    <label><input type="checkbox" name="boletin" value="si"> Deseo suscribirme al newsletter técnico</label>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Cuéntanos sobre tu proyecto:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required minlength="10" maxlength="300"></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit" class="btn-gradiente">Enviar Solicitud</button>
+                    <button type="reset" class="btn-limpiar">Limpiar Formulario</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer-principal">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Contacto</h3>
+                <p>Email: contacto@auratech.com</p>
+                <p>Teléfono: +502 2200-0000</p>
+            </div>
+            
+            </div>
+        </div>
+        <div class="footer-copy">
+            <p>&copy; 2026 AuraTech Solutions. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

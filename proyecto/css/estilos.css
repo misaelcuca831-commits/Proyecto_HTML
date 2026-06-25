@@ -1,0 +1,290 @@
+
+/* 9. Declaración de 5 Variables CSS Obligatorias en :root */
+:root {
+    --principal: #4287f5;          /* 8. Color Hexadecimal */
+    --secundario: rgb(120,40,220); /* 8. Color RGB */
+    --texto: #222222;
+    --fondo: #f5f5f5;
+    --borde: #cccccc;
+    --blanco: white;              /* 8. Color por Nombre */
+}
+
+/* 12. Estilos básicos globales */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* font-family */
+    color: var(--texto);                                         /* color */
+    background-color: var(--fondo);                             /* background-color */
+    line-height: 1.6;
+}
+
+h2 {
+    text-align: center;                                          /* text-align */
+    margin: 30px 0;
+    font-size: 2rem;                                             /* font-size */
+}
+
+p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: var(--borde);
+    margin: 40px 0;
+}
+
+/* 1. Estilos Encabezado con Gradiente */
+.header-principal {
+    background: linear-gradient(to right, var(--secundario), var(--principal)); /* 10. Primer Gradiente */
+    color: var(--blanco);
+    padding: 15px 0;
+}
+
+.header-container {
+    width: 85%;                                                  /* width */
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+}
+
+.logo-img {
+    width: 50px;                                                 /* width */
+    height: auto;                                                /* height */
+    margin-right: 15px;
+}
+
+.site-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Menú de navegación utilizando listas */
+.nav-principal ul {
+    list-style: none;
+    display: flex;
+}
+
+.nav-principal ul li {
+    margin-left: 20px;
+}
+
+.nav-principal ul li a {
+    color: var(--blanco);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+/* 2. Banner Principal con Imagen de Fondo Destacada */
+.banner-principal {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../img/banner.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 350px;                                               /* height */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--blanco);
+    text-align: center;
+}
+
+.banner-content {
+    width: 70%;
+}
+
+.banner-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: var(--blanco);
+}
+
+/* 3. Información principal y 4. Listas */
+main {
+    width: 80%;
+    margin: 40px auto;
+}
+
+.seccion-info {
+    margin-bottom: 40px;
+    background-color: var(--blanco);
+    padding: 30px;
+    border-radius: 8px;
+    border: 1px solid var(--borde);
+}
+
+.lista-desordenada, .lista-ordenada {
+    margin-left: 30px;
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+
+.lista-desordenada li, .lista-ordenada li {
+    margin-bottom: 10px;
+}
+
+/* 5. Tabla relacionada con la temática */
+.seccion-tabla {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--blanco);
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid var(--borde);
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--principal);
+    color: var(--blanco);
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* 6. Galería de imágenes (Grid de mínimo 6 imágenes) */
+.grid-galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.grid-galeria img {
+    width: calc(33.333% - 15px);
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid var(--borde);
+}
+
+/* 7. Formulario */
+.seccion-formulario {
+    background-color: var(--blanco);
+    padding: 40px;
+    border-radius: 8px;
+    border: 1px solid var(--borde);
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input, .form-group select, .form-group textarea {
+    padding: 10px;
+    border: 1px solid var(--borde);
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.form-group-radio-check {
+    margin-bottom: 20px;
+}
+
+.form-group-radio-check p {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-group-radio-check label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: normal;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+/* 10. Segundo Gradiente para el botón de envío */
+.btn-gradiente {
+    background: linear-gradient(to right, #2575fc, #6a11cb); /* Segundo gradiente */
+    color: var(--blanco);
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    flex: 1;
+}
+
+.btn-limpiar {
+    background-color: #666666;
+    color: var(--blanco);
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    flex: 1;
+}
+
+/* 13. Pie de página */
+.footer-principal {
+    background-color: #222222;
+    color: var(--blanco);
+    padding: 30px 0 10px 0;
+    margin-top: 50px;
+}
+
+.footer-content {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.footer-info h3, .footer-sociales h3 {
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.social-icons img {
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+    background-color: var(--blanco);
+    padding: 5px;
+    border-radius: 50%;
+}
+
+.footer-copy {
+    text-align: center;
+    border-top: 1px solid #444444;
+    padding-top: 15px;
+    font-size: 0.9rem;
+}
